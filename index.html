@@ -1,0 +1,700 @@
+<!DOCTYPE html><html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Dr. Prasad's Clinic | Leading the Future of Healthcare</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Hanken+Grotesk:wght@400;500;600&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-secondary": "#ffffff",
+                      "on-primary-fixed": "#001b3f",
+                      "on-secondary-fixed-variant": "#004f58",
+                      "surface-variant": "#e3e2e7",
+                      "accent-gold": "#C5A059",
+                      "on-tertiary-container": "#d4815d",
+                      "glass-surface": "rgba(255, 255, 255, 0.7)",
+                      "on-secondary-fixed": "#001f24",
+                      "error-container": "#ffdad6",
+                      "on-tertiary-fixed-variant": "#743417",
+                      "outline": "#747781",
+                      "primary-container": "#002d62",
+                      "on-secondary-container": "#00616d",
+                      "on-primary-fixed-variant": "#24467c",
+                      "secondary-fixed-dim": "#00daf3",
+                      "surface": "#faf9fe",
+                      "outline-variant": "#c4c6d1",
+                      "surface-tint": "#3e5e95",
+                      "inverse-surface": "#2f3034",
+                      "on-surface": "#1a1b1f",
+                      "secondary-fixed": "#9cf0ff",
+                      "surface-container-low": "#f4f3f8",
+                      "surface-container": "#eeedf2",
+                      "background": "#faf9fe",
+                      "tertiary-container": "#541d02",
+                      "on-error-container": "#93000a",
+                      "on-tertiary": "#ffffff",
+                      "primary-fixed-dim": "#abc7ff",
+                      "surface-dim": "#dad9df",
+                      "inverse-primary": "#abc7ff",
+                      "on-surface-variant": "#43474f",
+                      "on-tertiary-fixed": "#360f00",
+                      "tertiary": "#330e00",
+                      "tertiary-fixed": "#ffdbcd",
+                      "on-primary-container": "#7796d1",
+                      "on-primary": "#ffffff",
+                      "on-error": "#ffffff",
+                      "tertiary-fixed-dim": "#ffb597",
+                      "surface-container-high": "#e8e7ed",
+                      "surface-container-lowest": "#ffffff",
+                      "secondary-container": "#00e3fd",
+                      "on-background": "#1a1b1f",
+                      "inverse-on-surface": "#f1f0f5",
+                      "success-green": "#10B981",
+                      "error": "#ba1a1a",
+                      "surface-container-highest": "#e3e2e7",
+                      "secondary": "#006875",
+                      "clinical-white": "#F8FAFC",
+                      "primary-fixed": "#d7e2ff",
+                      "primary": "#00193c",
+                      "surface-bright": "#faf9fe"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "stack-md": "16px",
+                      "stack-sm": "8px",
+                      "section-gap": "80px",
+                      "stack-lg": "32px",
+                      "container-max": "1280px",
+                      "gutter": "24px",
+                      "margin-mobile": "16px"
+              },
+              "fontFamily": {
+                      "headline-lg-mobile": ["Manrope"],
+                      "label-sm": ["JetBrains Mono"],
+                      "body-md": ["Hanken Grotesk"],
+                      "body-lg": ["Hanken Grotesk"],
+                      "headline-lg": ["Manrope"],
+                      "display-lg": ["Manrope"],
+                      "headline-md": ["Manrope"]
+              },
+              "fontSize": {
+                      "headline-lg-mobile": ["28px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                      "label-sm": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                      "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "headline-lg": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                      "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                      "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 8px 32px rgba(0, 45, 98, 0.08);
+            transition: all 0.3s ease;
+        }
+        .glass-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 48px rgba(0, 45, 98, 0.12);
+            background: rgba(255, 255, 255, 0.85);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .fade-up {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+        .fade-up.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .btn-glow:hover {
+            box-shadow: 0 0 15px rgba(0, 227, 253, 0.4);
+        }
+        .masonry {
+            column-count: 1;
+            column-gap: 1.5rem;
+        }
+        @media (min-width: 768px) { .masonry { column-count: 2; } }
+        @media (min-width: 1024px) { .masonry { column-count: 3; } }
+        .masonry-item {
+            break-inside: avoid;
+            margin-bottom: 1.5rem;
+        }
+    </style>
+</head>
+<body class="bg-clinical-white text-on-surface font-body-md overflow-x-hidden">
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 w-full z-50 backdrop-blur-xl bg-glass-surface/80 border-b border-white/20 shadow-[0_8px_32px_rgba(0,45,98,0.08)] transition-all duration-300">
+<div class="max-w-container-max mx-auto px-gutter h-20 flex items-center justify-between">
+<div class="font-headline-md text-headline-md font-bold text-primary">
+                Dr. Prasad's Clinic
+            </div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="font-body-md text-body-md text-secondary border-b-2 border-secondary pb-1 transition-colors duration-300" href="#home">Home</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#about">About</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#services">Services</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#gallery">Gallery</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#contact">Contact</a>
+</div>
+<a class="hidden md:block bg-primary text-on-primary px-6 py-3 rounded-lg font-semibold btn-glow transition-all active:scale-95" href="https://wa.me/911234567890">
+                Book Appointment
+            </a>
+<button class="md:hidden text-primary p-2">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="relative min-h-screen flex items-center pt-20 overflow-hidden" id="home">
+<div class="absolute inset-0 z-0">
+<div class="w-full h-full bg-cover bg-center" data-alt="A professional medical clinic interior with high-end dental equipment, soft daylight streaming through large windows, and a sterile yet inviting atmosphere. The color palette features clean whites, deep blues, and cyan accents. High-resolution commercial photography style with a shallow depth of field." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBIj9UUCgJA4f0fYGmjqF-l4LZAYMjyfZRuOpVPH1Zyf3_E3C7kPZnI58Gc-mauJDRbmwyobSfLBNEocfoG8ucIaf7oo-Nv7Rci0JlmsKyS_GyaYBY2QyifrSQua0zNXT0DFAQuOIJgtvHD0u9AC3T_kuvBN_xZOHhICL638Hi7btKXdGZ8k_Pz7rG5RIiY3DlTRCQr0_hPYDaMbGC_PoxZjv8LFzZmyc8yFj_KIXec6xiI7IncVXtTYkvAyuqjStiNOe8SR9sgrhg')"></div>
+<div class="absolute inset-0 bg-gradient-to-r from-clinical-white via-clinical-white/80 to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-container-max mx-auto px-gutter grid md:grid-cols-2 gap-stack-lg items-center">
+<div class="fade-up visible">
+<span class="inline-block px-3 py-1 bg-secondary-container text-on-secondary-container font-label-sm text-label-sm rounded-full mb-stack-md">EXCELLENCE IN CARE</span>
+<h1 class="font-display-lg text-display-lg text-primary mb-stack-lg leading-tight">
+                    Leading the Future of <br><span class="text-secondary">Healthcare</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10 max-w-lg">
+                    Experience world-class medical expertise combined with state-of-the-art technology. At Dr. Prasad's Clinic, we prioritize your wellness through precision and compassion.
+                </p>
+<div class="flex flex-wrap gap-4">
+<a class="bg-secondary text-on-secondary px-8 py-4 rounded-lg font-semibold text-lg flex items-center gap-2 hover:bg-on-secondary-container transition-all btn-glow shadow-lg shadow-secondary/20" href="https://wa.me/911234567890">
+<span class="material-symbols-outlined">calendar_month</span>
+                        Book Appointment
+                    </a>
+<a class="px-8 py-4 rounded-lg font-semibold text-lg border-2 border-primary text-primary hover:bg-primary hover:text-on-primary transition-all" href="#services">
+                        Our Services
+                    </a>
+</div>
+<!-- Animated Counters -->
+<div class="grid grid-cols-3 gap-8 mt-16 border-t border-outline-variant/30 pt-10">
+<div>
+<div class="text-3xl font-bold text-primary mb-1"><span class="counter" data-target="15">15</span>+</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Years Experience</div>
+</div>
+<div>
+<div class="text-3xl font-bold text-primary mb-1"><span class="counter" data-target="10">10</span>k+</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Happy Patients</div>
+</div>
+<div>
+<div class="text-3xl font-bold text-primary mb-1"><span class="counter" data-target="50">50</span>+</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Specialists</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- About Section -->
+<section class="py-section-gap bg-surface" id="about">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="grid md:grid-cols-2 gap-16 items-center">
+<div class="relative fade-up visible">
+<div class="aspect-[4/3] rounded-2xl overflow-hidden shadow-2xl">
+<img class="w-full h-full object-cover" data-alt="A sophisticated medical clinic entrance with a reception desk, modern lighting, and a professional atmosphere in a high-tech healthcare facility." src="https://lh3.googleusercontent.com/aida/AP1WRLsZS0DImlWhAE91JQAWpDDjazdMeeof32EEf1vLYNsEZmQfzcmoc7OMcBPP5bZp9vigofJrTKIxSKyvhuhhULgEeXc8Ca7cM8t3COjHSegsYc5TTK47yM_ZnoWbRhS1VU8YhyWZxibLDAdBiP1xF3iDF43JCwdNI4LZpu-RQCEjMC7KQTN3SYUJsxxxzLCwVa5H2eayrmsC4iBw5VkVfjKsAR5rbKNPc4sseQ590zhOEqRQ9346zD8_bq8">
+</div>
+<div class="absolute -bottom-8 -right-8 glass-card p-6 rounded-xl hidden lg:block">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-secondary flex items-center justify-center text-on-secondary">
+<span class="material-symbols-outlined">verified</span>
+</div>
+<div>
+<div class="font-bold text-primary">ISO Certified</div>
+<div class="text-sm text-on-surface-variant">Standardized Medical Care</div>
+</div>
+</div>
+</div>
+</div>
+<div class="fade-up visible">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-6">Redefining Patient Care <br>Through Innovation</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-6">
+                        Dr. Prasad's Clinic was founded on the principle that medical care should be both advanced and accessible. For over 15 years, we have been at the forefront of healthcare innovation in Delhi, integrating the latest diagnostic tools with a patient-first approach.
+                    </p>
+<div class="space-y-4 mb-10">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary">check_circle</span>
+<p class="text-on-surface">Commitment to the highest ethical medical standards.</p>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary">check_circle</span>
+<p class="text-on-surface">Pioneers in minimally invasive treatment protocols.</p>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary">check_circle</span>
+<p class="text-on-surface">Personalized treatment plans tailored to individual needs.</p>
+</div>
+</div>
+<button class="bg-primary text-on-primary px-8 py-4 rounded-lg font-semibold hover:bg-on-primary-container transition-all">
+                        Learn More About Us
+                    </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Section -->
+<section class="py-section-gap relative" id="services">
+<div class="absolute inset-0 bg-secondary/5 -z-10 skew-y-3 origin-right"></div>
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="text-center mb-16 fade-up visible">
+<span class="text-secondary font-label-sm text-label-sm uppercase tracking-widest font-bold">Our Expertise</span>
+<h2 class="font-headline-lg text-headline-lg text-primary mt-2">Specialized Medical Services</h2>
+</div>
+<div class="grid md:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- General Dentistry -->
+<div class="glass-card p-6 rounded-2xl flex flex-col fade-up visible">
+<div class="h-48 rounded-xl overflow-hidden mb-6">
+<img class="w-full h-full object-cover" data-alt="A close-up view of advanced laser dental equipment being used in a clinical setting, showing the high-tech, precise medical tools used for surgeries in a modern healthcare facility." src="https://lh3.googleusercontent.com/aida/AP1WRLuYmnVhvtRAXoWwyRe7wpIclkoTPMrL2lTa2o3eYjwoT7JN2-C58iV-a02qQ1EuLSsY91DeWgykBULuBLiDSFekpQWEzQTjyzQRxxwLcY_EzSnm2ZV58r4_WJ71WfZOaCYJyJKaM1_T0b_rhN3LgjFywAxmSJ3Vjj_Y4LKHPchZ3rfEQv-npN0PV45Z1JsWlXYHsZPxyQdqS8GGoIQwPlyPR-NyfiCCuDyPRYYxrB5TqHSA_BjqLgBJwS4">
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-3">General Dentistry</h3>
+<p class="text-on-surface-variant mb-6 flex-grow">Comprehensive check-ups, cleaning, and preventative care for a lifetime of healthy smiles.</p>
+<a class="text-secondary font-semibold flex items-center gap-2 group" href="#">
+                        Explore <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+<!-- Cosmetic Surgery -->
+<div class="glass-card p-6 rounded-2xl flex flex-col fade-up visible" style="transition-delay: 100ms">
+<div class="h-48 rounded-xl overflow-hidden mb-6">
+<img class="w-full h-full object-cover" data-alt="A professional image of advanced periodontal surgery procedures, highlighting the clinical precision and specialized care provided in a high-end dental environment." src="https://lh3.googleusercontent.com/aida/AP1WRLuPetHSUi396I7cK50uoRwsdP8U3Up9VBPvfhCvTY8YzWyhVcb_WK_ygybaBRyD9K8HxItaZc_WozrQc9-6lOsvKPgAETXHX5zNK8ByM_IxiA_BPKNMaiUieTYtsfqo65evbBZN88r1sOzU_niWQkAusrh_3MOi061K2SqxHCnQf_cGi0-4tn_EmpLLUY5Rn3qiRNz0MGAEoCiP41zv_7ahIEZ-4-zNG5939w7K_WymMKBCLMwUeM-hY2M">
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-3">Cosmetic Surgery</h3>
+<p class="text-on-surface-variant mb-6 flex-grow">Enhance your natural beauty with our safe and advanced aesthetic procedures performed by experts.</p>
+<a class="text-secondary font-semibold flex items-center gap-2 group" href="#">
+                        Explore <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+<!-- Implants -->
+<div class="glass-card p-6 rounded-2xl flex flex-col fade-up visible" style="transition-delay: 200ms">
+<div class="h-48 rounded-xl overflow-hidden mb-6">
+<img class="w-full h-full object-cover" data-alt="A detailed high-resolution dental implant model showing the structure and precision of modern tooth replacement technology in a bright clinical setting." src="https://lh3.googleusercontent.com/aida/AP1WRLvBSmRyHwCcz5-Tb2q97pw43MuruAnSCELyfGA-D_s4oBQfeQW5BWChYzjVNnqbBh67gO1TrfG8rRuI2r8oGqLXEwCU3mmVEAW9U8IYuvrdKoT5r4jG2XlmlvyC6PtkznygC0wM26pVyab4X61Rx4v0z41soZw0wA0G6L1MeTDowfDtBewvivJcV8wSyQHR5qqgBQ_H7m1AyZnV3Vlk-PrKI3PmQVf2To7xq8Rv4vGACwWiyVfRgJ2ZSw">
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-3">Dental Implants</h3>
+<p class="text-on-surface-variant mb-6 flex-grow">Permanent solutions for missing teeth using the world's most reliable implant systems.</p>
+<a class="text-secondary font-semibold flex items-center gap-2 group" href="#">
+                        Explore <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+<!-- Root Canal -->
+<div class="glass-card p-6 rounded-2xl flex flex-col fade-up visible" style="transition-delay: 300ms">
+<div class="h-48 rounded-xl bg-primary/10 flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-6xl text-secondary" style="font-variation-settings: 'FILL' 1;">medical_services</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-3">Root Canal</h3>
+<p class="text-on-surface-variant mb-6 flex-grow">Painless and efficient endodontic treatments to save your natural teeth using microscopy.</p>
+<a class="text-secondary font-semibold flex items-center gap-2 group" href="#">
+                        Explore <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Doctor Profile Section -->
+<section class="py-section-gap bg-clinical-white" id="doctor">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="glass-card rounded-[2rem] overflow-hidden flex flex-col md:flex-row fade-up visible">
+<div class="md:w-5/12">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="A professional portrait of Dr. Prasad, a highly experienced medical professional with a warm and confident expression, wearing clinical attire in a modern medical office background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2q0H_D49dViK4QESp8xcfmZ5_O-OwaNWAoP7D05PuUE1z2dkYJxpG32SMQeTG4Iu1xEghc3w2EkXYM9m1WR6fbYb9_nye_Olb1yDS4vMskoRuAhXrUxx8sUKsc_mMda4S_a76Qg4uKbPbJrk3xRlc1JVMAOnq5qLaXgsn3jxp6-wJZ96J5NyFQucMXD2ty_JLGKLe9Kmx2DkPDSJ350W03qJyLbWOdSuokpQnSYnUddGdkIb7ZCrlNtqF4DaAW9isjHXSjFhIT74">
+</div>
+<div class="md:w-7/12 p-stack-lg md:p-16 flex flex-col justify-center">
+<span class="text-secondary font-bold font-label-sm text-label-sm mb-4">CHIEF MEDICAL OFFICER</span>
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">Dr. Prasad, MDS</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8">With a career spanning over 15 years, Dr. Prasad has established himself as a leader in advanced periodontal surgeries and implantology. He is dedicated to bringing global healthcare standards to his patients in Delhi.</p>
+<div class="grid grid-cols-2 gap-6 mb-10">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary">school</span>
+<span class="font-medium text-primary">Post Graduate (MDS)</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary">workspace_premium</span>
+<span class="font-medium text-primary">Gold Medalist</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary">biotech</span>
+<span class="font-medium text-primary">Laser Specialist</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary">public</span>
+<span class="font-medium text-primary">Global Researcher</span>
+</div>
+</div>
+<div class="flex gap-4">
+<button class="bg-primary text-on-primary px-8 py-3 rounded-lg hover:bg-on-primary-container transition-all">View Full Profile</button>
+<button class="text-secondary font-bold flex items-center gap-2 px-4">Watch Interview <span class="material-symbols-outlined">play_circle</span></button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Why Choose Us Section -->
+<section class="py-section-gap relative overflow-hidden">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="grid md:grid-cols-2 gap-16 items-center">
+<div class="fade-up visible">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-8">Why Thousands Trust <br>Dr. Prasad's Clinic</h2>
+<div class="space-y-8">
+<div class="flex gap-6 group">
+<div class="flex-shrink-0 w-14 h-14 rounded-2xl bg-secondary/10 flex items-center justify-center text-secondary group-hover:bg-secondary group-hover:text-on-secondary transition-all">
+<span class="material-symbols-outlined text-3xl">sanitizer</span>
+</div>
+<div>
+<h4 class="text-xl font-bold text-primary mb-2">Sterile Environment</h4>
+<p class="text-on-surface-variant">We follow stringent international sterilization protocols (Class B Autoclave) for patient safety.</p>
+</div>
+</div>
+<div class="flex gap-6 group">
+<div class="flex-shrink-0 w-14 h-14 rounded-2xl bg-secondary/10 flex items-center justify-center text-secondary group-hover:bg-secondary group-hover:text-on-secondary transition-all">
+<span class="material-symbols-outlined text-3xl">precision_manufacturing</span>
+</div>
+<div>
+<h4 class="text-xl font-bold text-primary mb-2">Advanced Technology</h4>
+<p class="text-on-surface-variant">Equipped with 3D Scanners, Dental Microscopes, and Waterlase Laser systems for precise care.</p>
+</div>
+</div>
+<div class="flex gap-6 group">
+<div class="flex-shrink-0 w-14 h-14 rounded-2xl bg-secondary/10 flex items-center justify-center text-secondary group-hover:bg-secondary group-hover:text-on-secondary transition-all">
+<span class="material-symbols-outlined text-3xl">patient_list</span>
+</div>
+<div>
+<h4 class="text-xl font-bold text-primary mb-2">Patient-First Approach</h4>
+<p class="text-on-surface-variant">Transparent pricing, zero wait-time policy, and comprehensive post-op support.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="fade-up order-first md:order-last visible">
+<div class="relative">
+<img class="rounded-3xl shadow-xl w-full" data-alt="A clean and modern clinical environment with white cabinetry, glass surfaces, and high-tech equipment. The lighting is soft and natural, emphasizing the sterile yet comfortable atmosphere of the healthcare facility." src="https://lh3.googleusercontent.com/aida/AP1WRLt1-FkIdxFECHC2e3ZkteYeLRyNJc4JcNL0KLnaFutqlhDEjR5Q_k8ymyXJMN7pHrLMOJB4J9di7SOE2Q1Im2blnekSN2G_gIJ4LdXYg-uf8D7sg2Ps9J-cTiEdyuyQYGzavIqP44jUQcPmGKBnb4Z8H2LEXbrumJbdDnodKA3sIxAC1l6f7T9vM4P5YuQVnSF_mZmp7Jaddgzi6BlZ5oRmaFQW-tpCHY510WIA0y7KeSNO8gh7n2IfY6I">
+<div class="absolute -top-10 -left-10 w-40 h-40 bg-secondary/20 rounded-full blur-3xl -z-10"></div>
+<div class="absolute -bottom-10 -right-10 w-40 h-40 bg-primary/20 rounded-full blur-3xl -z-10"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials Section -->
+<section class="py-section-gap bg-primary text-on-primary">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="text-center mb-16 fade-up visible">
+<span class="text-secondary-fixed-dim font-label-sm text-label-sm uppercase tracking-widest font-bold">Voices of Care</span>
+<h2 class="font-headline-lg text-headline-lg mt-2">What Our Patients Say</h2>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+<!-- Testimonial 1 -->
+<div class="bg-white/10 backdrop-blur-md p-8 rounded-2xl border border-white/10 hover:border-secondary transition-all fade-up visible">
+<div class="flex text-accent-gold mb-4">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="italic mb-8 text-on-primary/80">"Dr. Prasad is exceptional. The clinic's environment is so calming, and the root canal treatment was completely painless. Truly professional medical care in the heart of Delhi."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-secondary-fixed flex items-center justify-center text-primary font-bold">RK</div>
+<div>
+<div class="font-bold">Rahul Kapoor</div>
+<div class="text-sm text-on-primary/60">Business Executive</div>
+</div>
+</div>
+</div>
+<!-- Testimonial 2 -->
+<div class="bg-white/10 backdrop-blur-md p-8 rounded-2xl border border-white/10 hover:border-secondary transition-all fade-up visible" style="transition-delay: 100ms">
+<div class="flex text-accent-gold mb-4">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="italic mb-8 text-on-primary/80">"The best dental experience I've had. The staff is courteous, and Dr. Prasad's attention to detail during my implant surgery was remarkable. Highly recommended!"</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-secondary-fixed flex items-center justify-center text-primary font-bold">SM</div>
+<div>
+<div class="font-bold">Sneha Malhotra</div>
+<div class="text-sm text-on-primary/60">Professor</div>
+</div>
+</div>
+</div>
+<!-- Testimonial 3 -->
+<div class="bg-white/10 backdrop-blur-md p-8 rounded-2xl border border-white/10 hover:border-secondary transition-all fade-up visible" style="transition-delay: 200ms">
+<div class="flex text-accent-gold mb-4">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="italic mb-8 text-on-primary/80">"I was nervous about my cosmetic surgery, but Dr. Prasad explained everything clearly. The results are life-changing. Truly world-class standards."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-secondary-fixed flex items-center justify-center text-primary font-bold">AV</div>
+<div>
+<div class="font-bold">Anish Varma</div>
+<div class="text-sm text-on-primary/60">Creative Director</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Gallery Section -->
+<section class="py-section-gap" id="gallery">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="text-center mb-16 fade-up visible">
+<span class="text-secondary font-label-sm text-label-sm uppercase tracking-widest font-bold">Visual Excellence</span>
+<h2 class="font-headline-lg text-headline-lg text-primary mt-2">Clinic Gallery</h2>
+</div>
+<div class="masonry">
+<div class="masonry-item fade-up visible">
+<img class="w-full rounded-2xl hover:scale-[1.02] transition-transform duration-500" data-alt="A bright and airy clinical room with large windows, modern dental equipment, and high-tech facilities, showcasing the clean and advanced environment of the healthcare clinic." src="https://lh3.googleusercontent.com/aida/AP1WRLsp7qY9Bu_0TWCGquBHm9mc3HaDS1gvWjhp_GaDC1XLCwAutcGMdEpsXhHkfnFAIfQ6M8D_irZeEznhTRYr4yhieLLfWkQcPsrRmnv1VLCbEvLMcA2U_QU4ws3sx3LMTYABKUMS8T7C7uEkzrofb3gbW9SCrOGglB7V3t-tR-hCOQb5AQLI6B9xzRQePB4gvjh1r7UIZlPNMhl5nSPI2a3DDZog6xCD0Sr9aLSd-ml3ev-bGBWvwr2Ti2k">
+</div>
+<div class="masonry-item fade-up visible">
+<img class="w-full rounded-2xl hover:scale-[1.02] transition-transform duration-500" data-alt="A professional consultation room with comfortable seating, a modern desk, and clinical charts, designed for patient privacy and focused medical discussions in a modern clinic." src="https://lh3.googleusercontent.com/aida/AP1WRLud3_Bg0pa8AXNF-8uJeNYvoeIFBYw9ntAwW7G6cp3VILm9WW7Kl5_SQjP7-VlmK8osgxkArdDxti4RWfh7zWAEvIq50O_qzYOZJBU-Hm_L-Ftn2q2E6BLPESAthLtQiHKQt-vyp9LyWOEMRpMfTrSAEO5z3xDcjrdcYD3AqG3mY43OzcbD8wXm9JX9Thu5LXqIK9eAnPJfYNHdoRW72EhZ59qbsbhabiD6fB8vXn5inxIHjT63iTZ0pPE">
+</div>
+<div class="masonry-item fade-up visible">
+<img class="w-full rounded-2xl hover:scale-[1.02] transition-transform duration-500" data-alt="A wide-angle shot of the modern laboratory area within the clinic, featuring high-precision diagnostic tools and sterile workstations for advanced dental work." src="https://lh3.googleusercontent.com/aida/AP1WRLtHnDAuDqqejB8Js2yWCtfRUyLSEqUUy7xDMuWk5g6ttJfUX0RNruP1zlzSBtiV5yhrPAVdc4qzAqh9y1LAHZSul9GcnbjPDCVL5d2v4gY4qZVypXNIUOPd6sA7sx_LfDzRHcRw08FHaaWPeom_GXa6RPocrZbf2FZhvg3ZwZm38xLWEFnpVPEa2S_Y2j64hA-j9e__rhFfllwYmJ2uNsC4izsPy1rwzhJP7_-PocVuD4lOu0LVnYXZGaU">
+</div>
+<div class="masonry-item fade-up visible">
+<img class="w-full rounded-2xl hover:scale-[1.02] transition-transform duration-500" data-alt="A detailed view of a sterile treatment tray with modern dental instruments organized professionally, highlighting the clinic's commitment to hygiene and precision." src="https://lh3.googleusercontent.com/aida/AP1WRLv4b6aUQlAKEcJlQoJoH26ygvQC1iTGpt-Ik7QL2xwZyeF8rw_7zeIU4m-AHhhIBMObm8KfosbJduQjbKMOpC4aPvhNx-bp5UBVTV2Mfs3Nir_vgKheBTdXmsWzbk2Har_FT98Ag9HiscO17t2lMmDEMzQyOJuDD7V5EuVAAoh9-WZuJQZ2J2YC-17eeJySsfilzl_GpCsnUj-qE1V9IGQRM52xPZY4T-rYtyawJcXdNK0kzBeaci6oLw">
+</div>
+<div class="masonry-item fade-up visible">
+<img class="w-full rounded-2xl hover:scale-[1.02] transition-transform duration-500" data-alt="A warm and inviting reception area with comfortable furniture, decorative plants, and soft atmospheric lighting, designed to make patients feel at ease in the modern clinic." src="https://lh3.googleusercontent.com/aida/AP1WRLsnCi5iWYIZF9hSnJCzA2RUUMfNTMUQcDGddmkq9ZtyOvADY4D4ekvnrNgEy8c7ZHpOilxVE-EJAG10Oov2WESn6V1BMuTeqVWcsQx-iue7nnR9hM0RvWQYb9kpweJc7-ZzwR3W10-1c9tHzPTb2jsIJDJLZA7lJWUh7wDCSAyzyVT9yioqDw2kIzwUa21uPr32iJgMze3mBEeYcIRZKAZdZLpIlF0AuvPfVSMdQthVgyJKLOfLoItxo2A">
+</div>
+</div>
+</div>
+</section>
+<!-- Contact & Map Section -->
+<section class="py-section-gap bg-surface relative" id="contact">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="grid lg:grid-cols-2 gap-16">
+<div class="fade-up visible">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-8">Get In Touch</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10">
+                        Have questions or ready to schedule your consultation? Our team is here to assist you with any inquiries regarding our treatments or your visit.
+                    </p>
+<div class="space-y-6">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-secondary/10 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<div>
+<h5 class="font-bold text-primary">Location</h5>
+<p class="text-on-surface-variant">Plot 12, Medical Square, South Delhi, Delhi 110001</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-secondary/10 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined">call</span>
+</div>
+<div>
+<h5 class="font-bold text-primary">Phone</h5>
+<p class="text-on-surface-variant">+91 98765 43210</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-secondary/10 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined">mail</span>
+</div>
+<div>
+<h5 class="font-bold text-primary">Email</h5>
+<p class="text-on-surface-variant">contact@drprasadclinic.com</p>
+</div>
+</div>
+</div>
+<div class="mt-12 h-64 rounded-2xl overflow-hidden shadow-inner grayscale opacity-80 hover:grayscale-0 hover:opacity-100 transition-all border border-outline-variant/30">
+<div class="w-full h-full bg-gray-200 flex items-center justify-center" data-location="Delhi">
+<span class="text-on-surface-variant">Map View of South Delhi Clinic</span>
+</div>
+</div>
+</div>
+<div class="fade-up visible">
+<form class="glass-card p-10 rounded-3xl space-y-6">
+<h3 class="font-headline-md text-headline-md text-primary mb-6">Send a Message</h3>
+<div class="grid grid-cols-2 gap-6">
+<div class="flex flex-col gap-2">
+<label class="font-label-sm text-label-sm text-on-surface-variant">Full Name</label>
+<input class="bg-clinical-white border-0 border-b border-outline-variant focus:border-secondary focus:ring-0 transition-all py-3 px-4" placeholder="John Doe" type="text">
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-sm text-label-sm text-on-surface-variant">Phone Number</label>
+<input class="bg-clinical-white border-0 border-b border-outline-variant focus:border-secondary focus:ring-0 transition-all py-3 px-4" placeholder="+91 00000 00000" type="tel">
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-sm text-label-sm text-on-surface-variant">Select Service</label>
+<select class="bg-clinical-white border-0 border-b border-outline-variant focus:border-secondary focus:ring-0 transition-all py-3 px-4">
+<option>General Consultation</option>
+<option>Dental Implants</option>
+<option>Cosmetic Surgery</option>
+<option>Orthodontics</option>
+</select>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-sm text-label-sm text-on-surface-variant">Your Message</label>
+<textarea class="bg-clinical-white border-0 border-b border-outline-variant focus:border-secondary focus:ring-0 transition-all py-3 px-4" placeholder="How can we help you today?" rows="4"></textarea>
+</div>
+<button class="w-full bg-secondary text-on-secondary py-4 rounded-xl font-bold btn-glow transition-all active:scale-95 shadow-lg shadow-secondary/20">Send Message</button>
+</form>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-primary text-on-primary py-stack-lg border-t border-outline/20">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-stack-lg mb-12">
+<div class="space-y-4">
+<div class="font-headline-md text-headline-md font-bold text-on-primary">Dr. Prasad's Clinic</div>
+<p class="text-on-primary-fixed-variant text-sm">Providing exceptional medical care with integrity and innovation. Your health is our priority.</p>
+</div>
+<div>
+<h5 class="font-bold mb-6">Quick Links</h5>
+<ul class="space-y-3">
+<li class=""><a class="text-on-primary-fixed-variant hover:text-accent-gold transition-all" href="#">About Us</a></li>
+<li class=""><a class="text-on-primary-fixed-variant hover:text-accent-gold transition-all" href="#">Our Services</a></li>
+<li class=""><a class="text-on-primary-fixed-variant hover:text-accent-gold transition-all" href="#">Patient Portal</a></li>
+<li class=""><a class="text-on-primary-fixed-variant hover:text-accent-gold transition-all" href="#">Privacy Policy</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-bold mb-6">Specialties</h5>
+<ul class="space-y-3">
+<li class=""><a class="text-on-primary-fixed-variant hover:text-accent-gold transition-all" href="#">Cosmetic Dentistry</a></li>
+<li class=""><a class="text-on-primary-fixed-variant hover:text-accent-gold transition-all" href="#">Implantology</a></li>
+<li class=""><a class="text-on-primary-fixed-variant hover:text-accent-gold transition-all" href="#">Periodontics</a></li>
+<li class=""><a class="text-on-primary-fixed-variant hover:text-accent-gold transition-all" href="#">Laser Surgery</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-bold mb-6">Clinic Hours</h5>
+<ul class="space-y-3 text-on-primary-fixed-variant text-sm">
+<li class="flex justify-between"><span class="">Mon - Fri:</span> <span class="">9:00 AM - 8:00 PM</span></li>
+<li class="flex justify-between"><span class="">Saturday:</span> <span class="">9:00 AM - 5:00 PM</span></li>
+<li class="flex justify-between"><span class="">Sunday:</span> <span class="text-secondary-fixed">By Appointment</span></li>
+</ul>
+</div>
+</div>
+<div class="pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4 text-xs uppercase tracking-widest text-on-primary-fixed-variant">
+<div class="">© 2024 Dr. Prasad's Clinic. Professional Medical Care.</div>
+<div class="flex gap-6">
+<a href="#" class="">Terms of Service</a>
+<a href="#" class="">Medical Disclaimer</a>
+</div>
+</div>
+</div>
+</footer>
+<!-- Bottom Navigation Bar (Mobile) -->
+<nav class="fixed bottom-0 w-full z-50 md:hidden backdrop-blur-lg bg-glass-surface/90 rounded-t-xl shadow-[0_-4px_20px_rgba(0,45,98,0.1)] flex justify-around items-center px-4 py-3">
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:scale-105 transition-transform p-2" href="tel:+919876543210">
+<span class="material-symbols-outlined">call</span>
+<span class="font-label-sm text-label-sm">Call</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:scale-105 transition-transform p-2" href="https://wa.me/919876543210">
+<span class="material-symbols-outlined">chat</span>
+<span class="font-label-sm text-label-sm">WhatsApp</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:scale-105 transition-transform p-2" href="#contact">
+<span class="material-symbols-outlined">location_on</span>
+<span class="font-label-sm text-label-sm">Location</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-full p-3 shadow-lg" href="#home">
+<span class="material-symbols-outlined">calendar_month</span>
+<span class="font-label-sm text-label-sm">Book</span>
+</a>
+</nav>
+<!-- Floating WhatsApp Button -->
+<a class="fixed bottom-24 right-6 md:bottom-10 md:right-10 z-40 w-16 h-16 bg-[#25D366] text-white rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition-transform duration-300" href="https://wa.me/919876543210">
+<svg class="w-8 h-8 fill-current" viewBox="0 0 24 24">
+<path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"></path>
+</svg>
+</a>
+<script>
+        // Intersection Observer for fade-up animations
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+        // Smooth scroll for nav links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Simple counter animation
+        const counters = document.querySelectorAll('.counter');
+        const speed = 200;
+
+        const animateCounters = () => {
+            counters.forEach(counter => {
+                const target = +counter.getAttribute('data-target');
+                const count = +counter.innerText;
+                const inc = target / speed;
+
+                if (count < target) {
+                    counter.innerText = Math.ceil(count + inc);
+                    setTimeout(animateCounters, 10);
+                } else {
+                    counter.innerText = target;
+                }
+            });
+        };
+
+        // Trigger counter when hero section is visible
+        const heroObserver = new IntersectionObserver((entries) => {
+            if (entries[0].isIntersecting) {
+                animateCounters();
+                heroObserver.disconnect();
+            }
+        });
+        heroObserver.observe(document.querySelector('#home'));
+
+        // Navbar blur and color change on scroll
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('py-2', 'bg-glass-surface/95');
+                nav.classList.remove('h-20');
+                nav.classList.add('h-16');
+            } else {
+                nav.classList.remove('py-2', 'bg-glass-surface/95');
+                nav.classList.add('h-20');
+                nav.classList.remove('h-16');
+            }
+        });
+    </script>
+
+
+</body></html>
